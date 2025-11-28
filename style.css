@@ -1,0 +1,60 @@
+h1{
+    color:whitesmoke;
+    font-size: 50px;
+    text-align: center;
+    background-color: rgb(19, 241, 53);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    border: 10px solid black;
+    border-radius: 10px;
+}
+h2{
+    margin:30px;
+    padding:30px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+    line-height: normal;
+    color:black;
+    border:5px dashed red;
+    text-decoration: underline;
+    text-transform: uppercase;
+    box-lines: single;
+
+    
+}h3{
+    margin:40px;
+    padding:40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+    line-height: normal;
+    color:blue;
+    border:5px dashed green;
+    text-decoration: underline;
+    text-transform: uppercase;
+    box-lines: single;
+
+    
+}
+button {
+   
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: larger;
+    line-height: normal;
+    color: blue;
+    border: 5px dashed green;
+    text-decoration: underline;
+    text-transform: uppercase;
+    background-color: aquamarine;
+}
+ div{
+        width: 100px;
+        height: 100px;
+        padding: 10px;
+        border: 5px solid gray;
+        margin: 10px;
+        text-align: center;
+    }
